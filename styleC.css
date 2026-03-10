@@ -1,0 +1,29 @@
+h1{
+    letter-spacing: 10px;
+    font-size: 4rem;
+}
+
+header{
+    background-image: url(./img1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+ 
+ul{
+   list-style-type: none;
+}
+
+.footer.custom{
+    height: 300px;
+}
+
+nav{
+    z-index: 999;
+}
+
+@media screen and (max-width: 670px){
+h1{
+    font-size: 2rem;
+}
+}
+    
